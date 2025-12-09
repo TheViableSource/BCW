@@ -1,0 +1,25 @@
+/**
+ * Gutenberg Block Editor Styles
+ */
+
+.c7wsf-block-editor {
+	min-height: 300px;
+}
+
+.c7wsf-block-preview {
+	font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+
+/* Block Icon in Inserter */
+.block-editor-block-types-list__item-icon svg {
+	fill: currentColor;
+}
+
+/* Inspector Controls Styling */
+.components-panel__body .components-base-control {
+	margin-bottom: 16px;
+}
+
+.components-panel__body .components-base-control:last-child {
+	margin-bottom: 0;
+}
